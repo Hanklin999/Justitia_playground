@@ -6,7 +6,9 @@ Question bank: official Ministry of Examination past papers, ROC years 105–114
 
 Chinese user guide (使用說明): [`README.zh-TW.md`](./README.zh-TW.md)
 
-<!-- IMAGE: hero shot — see "Screenshots" below for the full list -->
+**[Open the live platform](https://exam-justitia-playground.netlify.app/)**
+
+![Justitia's Playground homepage](demo/home-desktop.png)
 
 ## What it does
 
@@ -89,27 +91,39 @@ lib/                 Supabase browser client, shared types
 supabase/sql_editor_v3/  ordered SQL migrations
 etl/                 PDF → structured question pipeline
 data/                source manifests and notices
+demo/                product screenshots
 scripts/             data validation, TS syntax check
 ```
 
-## Screenshots
+## Product screenshots
 
-Put images in `docs/images/` and reference them from both READMEs. Recommended set:
+The following screens show the learning workflow, from practice selection to performance diagnosis and spaced review.
 
-| File | Shot | Why |
-| --- | --- | --- |
-| `home-desktop.png` | Landing page, desktop | Hero image at the top of the README |
-| `practice-year-collapsed.png` | 依年度 with year sections collapsed | Shows the collapse-first design |
-| `practice-subject-builder.png` | 依科目 three-step builder with the summary bar | Explains custom papers |
-| `exam-mobile.png` | Answering screen on a phone, index collapsed | The headline v3.12.8 change |
-| `exam-mobile-index-open.png` | Same screen with the index expanded | Shows nothing was removed |
-| `exam-desktop.png` | Answering screen on desktop with the left index | Desktop layout is unchanged |
-| `results-overview.png` | Score hero + pace report expanded | Diagnosis capability |
-| `results-question-wrong.png` | One imperfect question with error tagging open | Core review loop |
-| `review-dashboard.png` | 今日待複習 with due counts | Spaced review |
-| `history-filters.png` | History with the filter panel expanded and chips visible | Filtering/sorting |
+### 1. Custom practice builder
 
-Use 2× device pixel ratio, crop out browser chrome, and use a real attempt with plausible data. For mobile shots, 390×844 matches the measurements quoted above. Avoid showing a real email address in the header — sign in with a test account or blur it.
+Build a mock exam by selecting years, subjects and question count.
+
+![Custom practice builder](demo/practice-subject-builder.png)
+
+### 2. Timed exam experience
+
+Answer questions with timing, question navigation, confidence tracking and notes.
+
+![Desktop exam experience](demo/exam-desktop.png)
+
+### 3. Performance analytics
+
+Review exam performance, pacing and diagnostic feedback to identify where improvement is needed.
+
+![Exam results and performance diagnostics](demo/results-overview.png)
+
+### 4. Adaptive spaced review
+
+Prioritize questions due for review using past results and recorded confidence.
+
+![Spaced-review dashboard](demo/review-dashboard.png)
+
+All product screenshots are available in [`demo/`](demo/).
 
 ## Licence & notice
 
